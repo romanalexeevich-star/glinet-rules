@@ -409,7 +409,7 @@ t3.chat
 31.13.72.0/24
 57.144.248.0/24
 
-Twitter
+##Twitter
 // Узлы и подсети
 68.232.32.0/20
 199.232.0.0/16
@@ -444,7 +444,14 @@ Twitter
 199.232.188.158
 172.66.0.0/24
 
-Telegram
+##Telegram
+telegram.org
+t.me
+telegram.me
+telegram.dog
+telegra.ph
+tdesktop.com
+149.154.160.0/20
 149.154.164.0/22
 149.154.160.0/20
 91.108.8.0/22
