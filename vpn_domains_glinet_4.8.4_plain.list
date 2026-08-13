@@ -858,12 +858,18 @@ cloudfront.net
 23.227.38.74
 
 #bing
-bing.com
-live.com
-microsoftonline.com
-microsoftonline-p.com
-msauth.net
-msauthimages.net
-msftauth.net
-msftauthimages.net
+www.bing.com
+login.live.com
+account.live.com
+login.microsoftonline.com
+logincdn.msauth.net
+aadcdn.msauth.net
+aadcdn.msftauth.net
+aadcdn.msftauthimages.net
+secure.aadcdn.microsoftonline-p.com
 bingwebmastertools.com
+accounts.google.com
+apis.google.com
+googleapis.com
+gstatic.com
+googleusercontent.com
